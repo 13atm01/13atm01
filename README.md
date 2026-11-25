@@ -10,15 +10,14 @@
 
 <details open>
     <summary>🚀&nbsp;<b>My Bio</b></summary>   
-    <b>Hi, I'm <a href="">Andi Trisna Mukti</a></b>, On this github account I share my scripts which include Ricing Linux Desktop, Plasma Splash Screens, GRUB Themes and all anime themed.
+    <b>Hi, I'm <a href="">Andi Trisna Mukti</a></b>, On this github account I share my scripts which include Ricing Linux Desktop, Plasma Splash Screens, GRUB Themes, SDDM Themes and all from anime/game themed.
 </details>
 
 <details open>
     <summary>🚀&nbsp;<b>My Statistics</b></summary>    
-
 <p align="center">
     <a href="#">
-        <img alt="Trophy" src="https://github-profile-trophy.vercel.app/?username=13atm01&row=1&column=5&margin-w=20&theme=flat&no-bg=true&no-frame=true"/>
+        <img alt="Summary" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=13atm01&bg_color=ffffff&text_color=000000&chart_color=8727D8&title_color=25A8E1&icon_color=19D6FF&animation=sequence"/>
     </a>
 </p>
 <p align="center">
@@ -28,12 +27,13 @@
 </p>
 <p align="center">
     <a href="#">
-        <img alt="GitHub Stats" src="https://bad-apple-github-readme.vercel.app/api?show_bg=1&username=13atm01&show_icons=true&hide_border=false&icon_color=25A8E1&title_color=8727D8&text_color=3B4252&bg_color=ffffff&include_all_commits=true"/>
+        <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?show_bg=1&username=13atm01&show_icons=true&hide_border=false&icon_color=25A8E1&title_color=8727D8&text_color=3B4252&bg_color=ffffff&include_all_commits=true"/>
     </a>
 </p>
 <p align="center">
     <a href="#">
-        <img height="180px" alt="Top Language" src="https://bad-apple-github-readme.vercel.app/api/top-langs/?username=13atm01&hide_border=false&title_color=8727D8&text_color=3B4252&layout=compact"/>
+        <img height="170px" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=13atm01&bg_color=ffffff&title_color=8727D8&text_color=000000&animation=sequence"/>
+        <img height="170px" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=13atm01&bg_color=ffffff&title_color=8727D8&text_color=000000&animation=sequence"/>
     </a>
 </p>
 </details>

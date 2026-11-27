@@ -17,11 +17,6 @@
     <summary>🚀&nbsp;<b>My Statistics</b></summary>
 <p align="center">
     <a href="#">
-        <img alt="Trophies" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=13atm01&margin-w=5&title=-Reviews,-PullRequest,-Issues"/>
-    </a>
-</p>
-<p align="center">
-    <a href="#">
         <img alt="Summary" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=13atm01&bg_color=ffffff&text_color=000000&chart_color=8727D8&title_color=25A8E1&icon_color=19D6FF&animation=sequence"/>
     </a>
 </p>
